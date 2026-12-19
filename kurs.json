@@ -7928,5 +7928,42 @@
       "caption": "Die Teile eines Essays ordnen",
       "sha256": "0b2d2506675dfae73a557365cb3bb29d1c1c0f5fef24df86a3ecd923c9551d3d"
     }
+  ],
+  "vergleiche": [
+    [
+      "Anrede",
+      "¿Cómo te llamas?",
+      "¿Cómo se llama usted?",
+      "Welche Frage passt, wenn du eine Person siezt?",
+      "Die zweite. Das Verb wechselt mit der Anrede von llamas zu llama. Das umgedrehte Fragezeichen steht schon am Anfang."
+    ],
+    [
+      "Ort und Herkunft",
+      "Soy de Sevilla.",
+      "Estoy en Sevilla.",
+      "In welcher Zeile kann die Person gerade in Madrid sein?",
+      "In der ersten. Soy de nennt die Herkunft. Estoy en verortet die Person im Moment des Sprechens."
+    ],
+    [
+      "Unterbrechung",
+      "Leía cuando sonó el teléfono.",
+      "Leí el mensaje y salí.",
+      "Welche Form zeigt eine laufende Handlung als Hintergrund?",
+      "Leía hält die Dauer offen. Sonó bezeichnet das Ereignis darin. Leí und salí stellen zwei abgeschlossene Schritte dar."
+    ],
+    [
+      "Gewissheit",
+      "Busco a la guía que habla alemán.",
+      "Busco una guía que hable alemán.",
+      "Wer sucht eine ganz bestimmte Person?",
+      "Die erste Person kennt ihre Reiseleiterin. In der zweiten Aussage ist nur eine gewünschte Eigenschaft bekannt. Hable steht im Subjuntivo."
+    ],
+    [
+      "Einräumung",
+      "Aunque llueve, saldremos.",
+      "Aunque llueva, saldremos.",
+      "Wer stellt Regen ausdrücklich als gegenwärtige Tatsache dar?",
+      "Die erste Form stellt ihn fest. Die zweite lässt ihn als möglichen oder für den Entschluss unerheblichen Umstand stehen."
+    ]
   ]
 }

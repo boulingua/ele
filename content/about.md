@@ -4,7 +4,7 @@ author: S. Le Boulanger
 page_type: section
 ---
 
-**Offene Übungsfassung** · [Schrift und Sprachhilfe](/einstieg/) · [Materialien](/materials/) · [Suche](/search/)
+**Offene Übungsfassung** · [Schrift und Sprachhilfe](/einstieg/) · [Lernhilfen](/hilfe/) · [Materialien](/materials/) · [Suche](/search/)
 
 Wähle eine Stufe oder einen Jahrgang. Zu jedem Lesetext gehören Übungen, Folien, Lernblätter und eine eigene Prüfungsübung mit Lösungen. Die Niveaustufen dienen zur Orientierung. Sprachliche und pädagogische Prüfung sowie Unterrichtserprobung stehen aus.
 

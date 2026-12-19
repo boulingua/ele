@@ -52,3 +52,9 @@ graph=json.loads((ROOT/'public/network/graph.json').read_text())
 assert graph['stats']['articles']==240 and len(graph['nodes'])==720
 assert {n['url'] for n in graph['nodes'] if n['type']=='article'}=={'/'+CODE+'/'+p+'/' for p in pages if not p.endswith('-exam')}
 print(json.dumps(dict(code=CODE,courses=len(courses),units=len(readings),exams=len(tests),pdf=len(seen),png=len(lock),graph=graph['stats'])))
+
+for key in ('','formen','glossar','kompetenzen','lernwege','unterricht','bewertung','planung','quellen'):
+    page=(ROOT/'public/hilfe'/key/'index.html').read_text()
+    if key=='formen':
+        assert page.count('data-role=key')==5 and page.count('lang='+LANG)>=10
+    if key=='planung':assert page.count('/units/')>=40

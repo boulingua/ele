@@ -6,6 +6,8 @@ Offene Unterrichtsmaterialien von **S. Le Boulanger** für Boulingua. 20 Kurse m
 
 **Arbeitsstand.** Die Texte sind Bearbeitungen von [DaF](https://github.com/boulingua/daf) und [EFL](https://github.com/boulingua/efl). Die Sprachfassungen, Lösungen, Stufenzuordnungen und Zeitangaben müssen vor dem Unterricht geprüft werden. Keine benotete Prüfung, keine bestätigte GER-Abdeckung und keine freigegebenen Aufnahmen. Schriftsatz core in Browser und Druck anhand der sprachspezifischen Zeichen prüfen.
 
+[Lernhilfen](https://boulingua.github.io/ele/hilfe/) mit fünf Sprachvergleichen, Glossar, Kompetenzübersicht, Lernstrategien, Unterrichtsplanung und Bewertungsbeispiel.
+
 ## Redaktion und Build
 
 Die Daten in kurs.json enthalten Quellverweise, Zieltexte, Arbeitsaufträge, Schlüssel und Bildprüfsummen. Änderungen dort vornehmen und die Ausgaben anschließend prüfen. Alte Meilensteine in ROADMAP.md und REFINEMENT.md sind historische Planungsstände.

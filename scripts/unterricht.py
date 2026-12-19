@@ -355,7 +355,7 @@ def pages():
     for u in C['units']: add(material(u))
     manifest['implements']=dict(distinct_descriptors=len({r['implements_id'] for r in manifest['realizations']}),proposed=sum(manifest['pages'].values()),asserted=0)
     write('curriculum.yml',dump(manifest))
-    intro=f"""**Offene Übungsfassung** · [Schrift und Sprachhilfe](/einstieg/) · [Materialien](/materials/) · [Suche](/search/)
+    intro=f"""**Offene Übungsfassung** · [Schrift und Sprachhilfe](/einstieg/) · [Lernhilfen](/hilfe/) · [Materialien](/materials/) · [Suche](/search/)
 
 Wähle eine Stufe oder einen Jahrgang. Zu jedem Lesetext gehören Übungen, Folien, Lernblätter und eine eigene Prüfungsübung mit Lösungen. Die Niveaustufen dienen zur Orientierung. Sprachliche und pädagogische Prüfung sowie Unterrichtserprobung stehen aus.
 """
@@ -420,5 +420,7 @@ Schreibe die Vorlage ab. Vergleiche Form und Reihenfolge der Zeichen. Decke die 
     for group,kind,label in [('presentations','presentation','Foliensätze'),('worksheets','worksheet','Arbeitsblätter')]:
         save('materials/'+group+'/_index',label,'[Zum Materialnetz](/materials/)',material_kind=kind,layout='materials-list')
     save('search','Suche','',layout='search')
+    from anhang import ausgeben
+    ausgeben(C,courses,save,tl,CALL,END,LEVELS)
 
 if __name__=='__main__':pages()

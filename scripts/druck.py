@@ -67,7 +67,7 @@ class Page:
         m,b=self.m,self.bw
         self.box(m,24,17,17,ACC)
         self.box(m+4,28,9,9,WHITE)
-        self.text(m+25,24,b*.62,18,'BOULINGUA    /    '+NAME.upper()+'    /    '+self.d['stage']+'    /    '+str(self.d['n']).zfill(2),11,True)
+        self.text(m+25,24,b*.62,18,'BOULINGUA  /  '+NAME.split(' (')[0].upper()+'  /  '+self.d['stage']+'  /  '+str(self.d['n']).zfill(2),11,True)
         self.text(self.w-m-173,24,173,18,self.role.upper(),10,True,color=MUTED)
         self.box(m,50,b,1.4,ACC)
         self.text(m,62,b,46 if self.land else 43,heading,28 if self.land else 23,True)
