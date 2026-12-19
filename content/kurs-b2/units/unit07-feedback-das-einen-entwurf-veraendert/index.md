@@ -62,7 +62,7 @@ Schreibe zwei Namen auf kleine Zettel. Gib jeder Person eine Frage zum Titel. We
 
 Sieh dir die Zeichnung „Kommentar zum Entwurf“ auf dem Lernblatt an. Falls du ohne Bild arbeitest, verwende den Bildtitel. Notiere eine Einzelheit, die auch im Text vorkommen könnte. Halte daneben fest, was du über die Situation noch nicht weißt. Vergleiche deine Vermutung nach dem ersten Lesen mit der Vorlage. Bilder können einen anderen Ausschnitt zeigen.
 
-**Darauf arbeitest du hin.** Schreibe konstruktives Randfeedback. Erhalte eine Stärke, erkläre ein Problem und gib eine mögliche Überarbeitung mit klar gekennzeichneten Annahmen an. Überlege vor dem Lesen, wer dein Ergebnis braucht. Notiere eine Frage, die diese Person stellen könnte. Lass unter der Frage Platz für eine Antwort aus dem Text.
+**Darauf arbeitest du hin.** Schreibe hilfreiche Randnotizen. Würdige eine Stärke, erkläre ein Problem und schlage eine Änderung vor. Kennzeichne dabei deine Annahmen. Überlege vor dem Lesen, wer dein Ergebnis braucht. Notiere eine Frage, die diese Person stellen könnte. Lass unter der Frage Platz für eine Antwort aus dem Text.
 
 ## 2. Lesen und verstehen {#input}
 
@@ -98,7 +98,7 @@ Formuliere die erste Aussage für jemanden, der den Text nicht lesen kann. Welch
 
 ### Aufgabe 2 · Genau lesen
 
-Welcher Teil der Bewerbung übersteigt die Belege? Welche Details verlangt der Förderer?
+Was verspricht der Antrag, ohne es zu belegen? Welche Angaben fordert der Geldgeber?
 
 Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kannst du die Rolle selbst übernehmen. Unterstreiche in deiner Antwort den Teil, den du am Text zeigen kannst. Kennzeichne selbst ergänzte Beispiele mit einem Stern. Vergleiche deine Lösung erst am Schluss mit der Musterantwort.
 
@@ -132,7 +132,7 @@ Gib deinem Gegenüber zuerst nur eine Fassung. Bitte um eine kurze Zusammenfassu
 {{< details title="Lösungen und Belege" role="key" >}}
 
 1. Orientiere dich an der ersten Sinneinheit. Vergleiche Personen, Handlung und Zeit mit dem Anfang der Vorlage.
-2. Das schulbezogene Versprechen ist unverhältnismäßig zu zwölf Tischen in einem Saal. Erstjährige Begünstigte und Häufigkeit des Zugangs.
+2. Zwölf Tische in einem einzigen Saal reichen kaum für den ganzen Bezirk. Gefragt ist, wer im ersten Jahr von dem Angebot profitiert und wie oft es genutzt werden kann.
 3. Vergleiche die vollständige Schreibweise mit dem folgenden Abschnitt.
 
 {{< tl block >}}
@@ -147,7 +147,7 @@ Bei Aufgabe 4 muss die erste Antwort aus dem Text hervorgehen. Die zusätzliche 
 
 ### Dein Beitrag zu „Feedback, das einen Entwurf verändert“
 
-Schreibe konstruktives Randfeedback. Erhalte eine Stärke, erkläre ein Problem und gib eine mögliche Überarbeitung mit klar gekennzeichneten Annahmen an. Schreibe deine Antwort in der Zielsprache. Plane als Orientierung zwei Absätze mit einer begründeten Einschränkung. Wenn dein Auftrag eine bestimmte Länge vorgibt, hat sie Vorrang. Bei kurzen Zielformaten gehören deine Erläuterungen auf ein separates Blatt.
+Schreibe hilfreiche Randnotizen. Würdige eine Stärke, erkläre ein Problem und schlage eine Änderung vor. Kennzeichne dabei deine Annahmen. Schreibe deine Antwort in der Zielsprache. Plane als Orientierung zwei Absätze mit einer begründeten Einschränkung. Wenn dein Auftrag eine bestimmte Länge vorgibt, hat sie Vorrang. Bei kurzen Zielformaten gehören deine Erläuterungen auf ein separates Blatt.
 
 Lege neben deinem Entwurf eine Spalte für Einwände an. Ordne jeder strittigen Behauptung eine mögliche Gegenposition zu. Wähle den stärksten Einwand aus und zeige, unter welcher Bedingung er deine Entscheidung verändern würde.
 
@@ -174,7 +174,7 @@ Nimm deine Frage vom Anfang wieder zur Hand. Beantworte sie mit einer konkreten 
 
 ## Hinweise für Lehrkräfte {#teacher-notes}
 
-Prüfen Sie vor dem Einsatz die Lesefassung gegen die Ausgangsquelle. Beobachten Sie bei „Feedback, das einen Entwurf verändert“, ob die Gruppe zwischen belegten und ergänzten Angaben unterscheidet. Besprechen Sie Aufgabe 2 anhand der Antwort „Das schulbezogene Versprechen ist unverhältnismäßig zu zwölf Tischen in einem Saal. Erstjährige Begünstigte und Häufigkeit des Zugangs.“ und lassen Sie andere begründete Lösungen zu. Halten Sie benötigte Hilfen und tatsächliche Bearbeitungszeit getrennt fest.
+Prüfen Sie vor dem Einsatz die Lesefassung gegen die Ausgangsquelle. Beobachten Sie bei „Feedback, das einen Entwurf verändert“, ob die Gruppe zwischen belegten und ergänzten Angaben unterscheidet. Besprechen Sie Aufgabe 2 anhand der Antwort „Zwölf Tische in einem einzigen Saal reichen kaum für den ganzen Bezirk. Gefragt ist, wer im ersten Jahr von dem Angebot profitiert und wie oft es genutzt werden kann.“ und lassen Sie andere begründete Lösungen zu. Halten Sie benötigte Hilfen und tatsächliche Bearbeitungszeit getrennt fest.
 
 ## Quellen
 

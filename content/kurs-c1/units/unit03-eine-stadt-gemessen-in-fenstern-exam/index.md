@@ -54,7 +54,7 @@ Wähle für deine erste Frage eine Information, die für das Verständnis der Si
 
 ## Aufgabe 3 · Einen eigenen Beitrag verfassen
 
-Entwickle zwei Lesarten des Papierboots. Verfolge die wiederholte Geste des Falten und erkläre, wie das Ende deine Beurteilung beeinflusst.
+Entwickle zwei Lesarten des Papierboots. Verfolge das wiederholte Falten und erkläre, wie das Ende deine Beurteilung beeinflusst.
 
 Schreibe deine Antwort in der Zielsprache. Orientiere dich an folgender Länge, sofern der Auftrag nichts Genaueres vorgibt — einen differenzierten Text mit Gegenargument und begründetem Schluss. Ordne deine Angaben so, dass die Person, die deinen Text liest, den Anlass versteht. Verwende eine genaue Einzelheit aus dem Material als Bezugspunkt. Eine erfundene Ergänzung darf keine belegte Angabe verändern. Wenn du eine Entscheidung triffst, gib den ausschlaggebenden Grund an.
 

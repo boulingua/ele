@@ -54,7 +54,7 @@ Wähle für deine erste Frage eine Information, die für das Verständnis der Si
 
 ## Aufgabe 3 · Einen eigenen Beitrag verfassen
 
-Entschuldige dich als Organisator, erkläre die Abfolge und schreibe einen klareren Satz für das nächste Aushang.
+Entschuldige dich als Organisator, erkläre die Abfolge und schreibe einen klareren Satz für den nächsten Aushang.
 
 Schreibe deine Antwort in der Zielsprache. Orientiere dich an folgender Länge, sofern der Auftrag nichts Genaueres vorgibt — einen kurzen zusammenhängenden Absatz. Ordne deine Angaben so, dass die Person, die deinen Text liest, den Anlass versteht. Verwende eine genaue Einzelheit aus dem Material als Bezugspunkt. Eine erfundene Ergänzung darf keine belegte Angabe verändern. Wenn du eine Entscheidung triffst, gib den ausschlaggebenden Grund an.
 

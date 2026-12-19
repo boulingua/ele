@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Stadt unter Beobachtung“ auf dem Lernblatt an. Falls
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Una asociación de vivienda propone instalar una cámara en la entrada de un jardín compartido tras tres informes de bancos dañados. El borrador del aviso promete un espacio más seguro y dice que las grabaciones se guardarían durante un mes. No dice quién las vería ni cómo la asociación mediría el éxito. Los residentes que usan el jardín para reuniones vespertinas temen que grabar cada llegada podría desanimar la asistencia. Otro residente sugiere mejorar primero la iluminación y revisar los informes de daños después de seis semanas.
+Una asociación de vivienda propone instalar una cámara en la entrada de un jardín compartido tras tres informes de bancos dañados. El borrador del aviso promete un espacio más seguro y dice que las grabaciones se guardarían durante un mes. No dice quién las vería ni cómo la asociación mediría el éxito. Los residentes que usan el jardín para reuniones vespertinas temen que grabar cada llegada desanime a los asistentes. Otro residente sugiere mejorar primero la iluminación y revisar los informes de daños después de seis semanas.
 {{< /tl >}}
 
 Zeichne einen Zeitstrahl. Trage nur Ereignisse ein, die du belegen kannst. Falls eine Reihenfolge unklar bleibt, verbinde die Ereignisse mit einer gestrichelten Linie.
@@ -75,7 +75,7 @@ Zeichne einen Zeitstrahl. Trage nur Ereignisse ein, die du belegen kannst. Falls
 **Aus dem Text**
 
 {{< tl block >}}
-Una · aviso · usan · semanas
+Una · aviso · residentes · semanas
 {{< /tl >}}
 
 Zeige jede dieser Stellen in der Vorlage. Wähle zwei aus. Schreibe neben die erste eine deutsche Bedeutung oder zeichne ein passendes Symbol. Übernimm die zweite mit den Wörtern, die unmittelbar davor oder danach stehen. Erkläre mit diesem Ausschnitt einer anderen Person, warum du genau diese Bedeutung gewählt hast.
@@ -98,14 +98,14 @@ Formuliere die erste Aussage für jemanden, der den Text nicht lesen kann. Welch
 
 ### Aufgabe 2 · Genau lesen
 
-Welche operative Frage bleibt unbeantwortet? Welche Alternative mit geringerer Auswirkung wird vorgeschlagen?
+Welche Frage zum Einsatz der Kamera bleibt offen? Welche weniger einschneidende Alternative wird vorgeschlagen?
 
 Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kannst du die Rolle selbst übernehmen. Unterstreiche in deiner Antwort den Teil, den du am Text zeigen kannst. Kennzeichne selbst ergänzte Beispiele mit einem Stern. Vergleiche deine Lösung erst am Schluss mit der Musterantwort.
 
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Una asociación de vivienda propone instalar una cámara en la entrada de un jardín compartido tras tres informes de bancos dañados. El borrador del aviso promete un espacio más seguro y dice que las grabaciones se guardarían durante un mes. No dice quién las vería ni cómo la asociación mediría el éxito. Los residentes que usan el jardín para reuniones vespertinas temen que grabar cada llegada podría desanimar la asistencia. Otro residente sugiere mejorar primero la iluminación y revisar los informes de daños después de seis 〔 … 〕.
+Una asociación de vivienda propone instalar una cámara en la entrada de un jardín compartido tras tres informes de bancos dañados. El borrador del aviso promete un espacio más seguro y dice que las grabaciones se guardarían durante un mes. No dice quién las vería ni cómo la asociación mediría el éxito. Los 〔 … 〕 que usan el jardín para reuniones vespertinas temen que grabar cada llegada desanime a los asistentes. Otro residente sugiere mejorar primero la iluminación y revisar los informes de daños después de seis semanas.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.
@@ -132,11 +132,11 @@ Gib deinem Gegenüber zuerst nur eine Fassung. Bitte um eine kurze Zusammenfassu
 {{< details title="Lösungen und Belege" role="key" >}}
 
 1. Orientiere dich an der ersten Sinneinheit. Vergleiche Personen, Handlung und Zeit mit dem Anfang der Vorlage.
-2. Wer hätte Zugriff auf die Aufnahmen. Verbessere die Beleuchtung und werte die Berichte nach sechs Wochen aus.
+2. Es ist unklar, wer die Aufnahmen sehen darf. Als Alternative könnte man die Beleuchtung verbessern und nach sechs Wochen die Schadensmeldungen prüfen.
 3. Vergleiche die vollständige Schreibweise mit dem folgenden Abschnitt.
 
 {{< tl block >}}
-semanas
+residentes
 {{< /tl >}}
 
 Bei Aufgabe 4 muss die erste Antwort aus dem Text hervorgehen. Die zusätzliche Frage geht darüber hinaus. Bei Aufgabe 5 bleibt die Kernaussage erhalten. Eine andere Formulierung ist möglich, wenn sie den Zusammenhang wahrt.
@@ -174,7 +174,7 @@ Nimm deine Frage vom Anfang wieder zur Hand. Beantworte sie mit einer konkreten 
 
 ## Hinweise für Lehrkräfte {#teacher-notes}
 
-Prüfen Sie vor dem Einsatz die Lesefassung gegen die Ausgangsquelle. Beobachten Sie bei „Eine Kamera am Tor“, ob die Gruppe zwischen belegten und ergänzten Angaben unterscheidet. Besprechen Sie Aufgabe 2 anhand der Antwort „Wer hätte Zugriff auf die Aufnahmen. Verbessere die Beleuchtung und werte die Berichte nach sechs Wochen aus.“ und lassen Sie andere begründete Lösungen zu. Halten Sie benötigte Hilfen und tatsächliche Bearbeitungszeit getrennt fest.
+Prüfen Sie vor dem Einsatz die Lesefassung gegen die Ausgangsquelle. Beobachten Sie bei „Eine Kamera am Tor“, ob die Gruppe zwischen belegten und ergänzten Angaben unterscheidet. Besprechen Sie Aufgabe 2 anhand der Antwort „Es ist unklar, wer die Aufnahmen sehen darf. Als Alternative könnte man die Beleuchtung verbessern und nach sechs Wochen die Schadensmeldungen prüfen.“ und lassen Sie andere begründete Lösungen zu. Halten Sie benötigte Hilfen und tatsächliche Bearbeitungszeit getrennt fest.
 
 ## Quellen
 

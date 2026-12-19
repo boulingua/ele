@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-El panadero quiere apagar la fuente por la noche porque tiene que dormir temprano. Una musicista trabaja por la tarde y disfruta del suave burbujeo en el camino de vuelta a casa. Ambos citan la tranquilidad del barrio como motivo de su postura. La panadería está justo en la plaza. La fuente tiene dos escalones para el flujo del agua.
+El panadero quiere apagar la fuente por la noche porque tiene que dormir temprano. Una música trabaja por la tarde y disfruta del suave burbujeo en el camino de vuelta a casa. Ambos citan la tranquilidad del barrio como motivo de su postura. La panadería está justo en la plaza. La fuente tiene dos escalones para el flujo del agua.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Un fajo de cartas nunca enviadas comienza cada una con una línea en blanco. La autora no pone fecha y solo utiliza el pronombre «nosotros». En la posterior edición en libro, sobre cada carta figura un nombre de lugar. Según el posfacio, los nombres de lugar proceden de otra mano. Deben facilitar la lectura. El orden de las hojas sigue los nombres de lugar. La edición ordena alfabéticamente. Una carta hasta ahora suelta lleva un tratamiento en singular.
+Un fajo de cartas nunca enviadas comienza cada una con una línea en blanco. La autora no pone fecha y solo utiliza el pronombre «nosotros». En la posterior edición en libro, sobre cada carta figura un nombre de lugar. Según el epílogo, los nombres de lugar proceden de otra mano. Deben facilitar la lectura. El orden de las hojas sigue los nombres de lugar. La edición ordena alfabéticamente. Una carta hasta ahora suelta lleva un tratamiento en singular.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

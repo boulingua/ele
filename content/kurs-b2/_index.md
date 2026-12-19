@@ -35,7 +35,7 @@ Schreibe eine Antwort für den Verein. Wäge beide Bedenken ab, schlage eine Tes
 
 ### [7. Feedback, das einen Entwurf verändert](/kurs-b2/units/unit07-feedback-das-einen-entwurf-veraendert/)
 
-Schreibe konstruktives Randfeedback. Erhalte eine Stärke, erkläre ein Problem und gib eine mögliche Überarbeitung mit klar gekennzeichneten Annahmen an. [Prüfungsübung](/kurs-b2/units/unit07-feedback-das-einen-entwurf-veraendert-exam/)
+Schreibe hilfreiche Randnotizen. Würdige eine Stärke, erkläre ein Problem und schlage eine Änderung vor. Kennzeichne dabei deine Annahmen. [Prüfungsübung](/kurs-b2/units/unit07-feedback-das-einen-entwurf-veraendert-exam/)
 
 ### [8. Das Interview in zwei Stimmen](/kurs-b2/units/unit08-das-interview-in-zwei-stimmen/)
 
@@ -47,7 +47,7 @@ Bereite ein öffentliches Update und eine kurze Notiz an den Ausschuss vor. Erha
 
 ### [10. Zwei Rezensionen über einen Raum](/kurs-b2/units/unit10-zwei-rezensionen-ueber-einen-raum/)
 
-Vergleiche die beiden Rezensionen für ein Museumsnewsletter. Identifiziere ihre unterschiedlichen Maßstäbe und bewerte den vorgeschlagenen Guide anhand beider. [Prüfungsübung](/kurs-b2/units/unit10-zwei-rezensionen-ueber-einen-raum-exam/)
+Vergleiche die beiden Rezensionen für einen Museumsnewsletter. Identifiziere ihre unterschiedlichen Maßstäbe und bewerte den vorgeschlagenen Guide anhand beider. [Prüfungsübung](/kurs-b2/units/unit10-zwei-rezensionen-ueber-einen-raum-exam/)
 
 ### [11. Der stärkste Einwand](/kurs-b2/units/unit11-der-staerkste-einwand/)
 

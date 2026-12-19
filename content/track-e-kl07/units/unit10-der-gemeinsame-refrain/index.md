@@ -69,7 +69,7 @@ Sieh dir die Zeichnung „Gemeinsam Musik hören“ auf dem Lernblatt an. Falls 
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Para nuestra canción, cuatro grupos escriben un estrofa cada uno. Los textos son diferentes, pero el estribillo debe funcionar para todos. Una palabra aparece en cada estrofa: camino. El estribillo tiene dos líneas.
+Para nuestra canción, cuatro grupos escriben una estrofa cada uno. Los textos son diferentes, pero el estribillo debe funcionar para todos. Una palabra aparece en cada estrofa: camino. El estribillo tiene dos líneas.
 {{< /tl >}}
 
 Gib jedem Satz ein Zeichen. Lege die Zeichen in eine Reihe. Verdecke einen Satz und finde anhand der Nachbarzeichen heraus, welche Angabe fehlt.
@@ -107,7 +107,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Para nuestra canción, cuatro grupos escriben un estrofa cada uno. Los textos son diferentes, pero el estribillo debe funcionar para todos. Una palabra aparece en cada estrofa: camino. El estribillo tiene dos 〔 … 〕.
+Para nuestra canción, cuatro grupos escriben una estrofa cada uno. Los textos son diferentes, pero el estribillo debe funcionar para todos. Una palabra aparece en cada estrofa: camino. El estribillo tiene dos 〔 … 〕.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

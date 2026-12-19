@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-A Toni le ha gustado las prácticas en la empresa. Le gusta el trabajo con madera, pero los largos trayectos en coche fueron agotadores. Compara una formación allí con un curso escolar más. La escuela ofrece un curso de tecnología. En otoño hay un día de orientación.
+A Toni le han gustado las prácticas en la empresa. Le gusta el trabajo con madera, pero los largos trayectos en coche fueron agotadores. Compara una formación allí con un curso escolar más. La escuela ofrece un curso de tecnología. En otoño hay un día de orientación.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

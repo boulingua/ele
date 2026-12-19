@@ -37,7 +37,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Un teatro puede restaurar una colección. Los bocetos de vestuario son consultados con frecuencia y permanecen estables. Las ensayos grabados requieren un reproductor que está fallando. Varios intérpretes pidieron revisar extractos antes del uso público. El registro de visitantes solo registra consultas completadas.
+Un teatro puede restaurar una colección. Los bocetos de vestuario son consultados con frecuencia y permanecen estables. Los ensayos grabados requieren un reproductor que está fallando. Varios intérpretes pidieron revisar extractos antes del uso público. El registro de visitantes solo registra consultas completadas.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern
@@ -77,7 +77,7 @@ Vergleiche jede Antwort mit der zugehörigen Aufgabenstellung. Prüfe besonders 
 2. Je ein Punkt für eine präzise beantwortbare Frage, die zutreffende Antwort und eine thematisch passende offene Frage. Als Bezug für die erste Frage eignet sich etwa der folgende Ausschnitt.
 
 {{< tl block >}}
-Un teatro puede restaurar una colección. Los bocetos de vestuario son consultados con frecuencia y permanecen estables. Las ensayos grabados requieren un reproductor que está fallando. Varios intérpretes pidieron revisar extractos antes del uso público. El registro de visitantes solo registra consultas completadas.
+Un teatro puede restaurar una colección. Los bocetos de vestuario son consultados con frecuencia y permanecen estables. Los ensayos grabados requieren un reproductor que está fallando. Varios intérpretes pidieron revisar extractos antes del uso público. El registro de visitantes solo registra consultas completadas.
 {{< /tl >}}
 
 3. Vergib je einen Punkt für die Umsetzung des Auftrags, einen korrekten Textbezug, die nachvollziehbare Reihenfolge und verständliche Formulierungen. Akzeptiere gleichwertige Lösungen. Ein bloßes Abschreiben erfüllt den Auftrag nicht. Bewerte denselben Fehler nur einmal.

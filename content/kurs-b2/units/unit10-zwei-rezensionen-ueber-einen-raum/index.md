@@ -62,7 +62,7 @@ Stell dir eine Nachricht mit dieser Überschrift vor. Von wem könnte sie kommen
 
 Sieh dir die Zeichnung „Zwei Standpunkte“ auf dem Lernblatt an. Falls du ohne Bild arbeitest, verwende den Bildtitel. Notiere eine Einzelheit, die auch im Text vorkommen könnte. Halte daneben fest, was du über die Situation noch nicht weißt. Vergleiche deine Vermutung nach dem ersten Lesen mit der Vorlage. Bilder können einen anderen Ausschnitt zeigen.
 
-**Darauf arbeitest du hin.** Vergleiche die beiden Rezensionen für ein Museumsnewsletter. Identifiziere ihre unterschiedlichen Maßstäbe und bewerte den vorgeschlagenen Guide anhand beider. Überlege vor dem Lesen, wer dein Ergebnis braucht. Notiere eine Frage, die diese Person stellen könnte. Lass unter der Frage Platz für eine Antwort aus dem Text.
+**Darauf arbeitest du hin.** Vergleiche die beiden Rezensionen für einen Museumsnewsletter. Identifiziere ihre unterschiedlichen Maßstäbe und bewerte den vorgeschlagenen Guide anhand beider. Überlege vor dem Lesen, wer dein Ergebnis braucht. Notiere eine Frage, die diese Person stellen könnte. Lass unter der Frage Platz für eine Antwort aus dem Text.
 
 ## 2. Lesen und verstehen {#input}
 
@@ -147,7 +147,7 @@ Bei Aufgabe 4 muss die erste Antwort aus dem Text hervorgehen. Die zusätzliche 
 
 ### Dein Beitrag zu „Zwei Rezensionen über einen Raum“
 
-Vergleiche die beiden Rezensionen für ein Museumsnewsletter. Identifiziere ihre unterschiedlichen Maßstäbe und bewerte den vorgeschlagenen Guide anhand beider. Schreibe deine Antwort in der Zielsprache. Plane als Orientierung zwei Absätze mit einer begründeten Einschränkung. Wenn dein Auftrag eine bestimmte Länge vorgibt, hat sie Vorrang. Bei kurzen Zielformaten gehören deine Erläuterungen auf ein separates Blatt.
+Vergleiche die beiden Rezensionen für einen Museumsnewsletter. Identifiziere ihre unterschiedlichen Maßstäbe und bewerte den vorgeschlagenen Guide anhand beider. Schreibe deine Antwort in der Zielsprache. Plane als Orientierung zwei Absätze mit einer begründeten Einschränkung. Wenn dein Auftrag eine bestimmte Länge vorgibt, hat sie Vorrang. Bei kurzen Zielformaten gehören deine Erläuterungen auf ein separates Blatt.
 
 Lege neben deinem Entwurf eine Spalte für Einwände an. Ordne jeder strittigen Behauptung eine mögliche Gegenposition zu. Wähle den stärksten Einwand aus und zeige, unter welcher Bedingung er deine Entscheidung verändern würde.
 

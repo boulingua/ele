@@ -69,7 +69,7 @@ Sieh dir die Zeichnung „Ein Selfie machen“ auf dem Lernblatt an. Falls du oh
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Hacemos una selfie después del ensayo. Dos niños quieren compartir la foto en el chat de la clase. Nika quiere pedir la opinión de todas las personas de la foto antes. Una persona ya se ha ido.
+Hacemos un selfi después del ensayo. Dos niños quieren compartir la foto en el chat de la clase. Nika quiere pedir la opinión de todas las personas de la foto antes. Una persona ya se ha ido.
 {{< /tl >}}
 
 Gib jedem Satz ein Zeichen. Lege die Zeichen in eine Reihe. Verdecke einen Satz und finde anhand der Nachbarzeichen heraus, welche Angabe fehlt.
@@ -107,7 +107,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-〔 … 〕 una selfie después del ensayo. Dos niños quieren compartir la foto en el chat de la clase. Nika quiere pedir la opinión de todas las personas de la foto antes. Una persona ya se ha ido.
+〔 … 〕 un selfi después del ensayo. Dos niños quieren compartir la foto en el chat de la clase. Nika quiere pedir la opinión de todas las personas de la foto antes. Una persona ya se ha ido.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

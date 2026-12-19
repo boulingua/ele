@@ -69,7 +69,7 @@ Sieh dir die Zeichnung „Klassenpodcast aufnehmen“ auf dem Lernblatt an. Fall
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Para nuestro podcast, entrevistamos al conserje. Su voz es baja porque el micrófono está lejos. Al fondo suena el timbre. Repetimos la última pregunta.
+Para nuestro pódcast, entrevistamos al conserje. Su voz es baja porque el micrófono está lejos. Al fondo suena el timbre. Repetimos la última pregunta.
 {{< /tl >}}
 
 Zeichne zwei Spalten für Personen und Dinge. Setze einen Pfeil, wenn zwei Einträge zusammengehören. Schreibe ein Wort aus dem Text neben den Pfeil.
@@ -107,7 +107,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Para nuestro podcast, entrevistamos al conserje. Su voz es baja porque el micrófono está lejos. Al fondo suena el timbre. Repetimos la última 〔 … 〕.
+Para nuestro pódcast, entrevistamos al conserje. Su voz es baja porque el micrófono está lejos. Al fondo suena el timbre. Repetimos la última 〔 … 〕.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

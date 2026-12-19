@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Para nuestro podcast, entrevistamos al conserje. Su voz es baja porque el micrófono está lejos. Al fondo suena el timbre. Repetimos la última pregunta. Para la próxima grabación, la sala de música está libre.
+Para nuestro pódcast, entrevistamos al conserje. Su voz es baja porque el micrófono está lejos. Al fondo suena el timbre. Repetimos la última pregunta. Para la próxima grabación, la sala de música está libre.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

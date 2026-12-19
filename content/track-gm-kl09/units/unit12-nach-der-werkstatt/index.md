@@ -69,7 +69,7 @@ Sieh dir die Zeichnung „Nach der zehnten Klasse“ auf dem Lernblatt an. Falls
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-A Toni le ha gustado las prácticas en la empresa. Le gusta el trabajo con madera, pero los largos trayectos en coche fueron agotadores. Compara una formación allí con un curso escolar más. La escuela ofrece un curso de tecnología.
+A Toni le han gustado las prácticas en la empresa. Le gusta el trabajo con madera, pero los largos trayectos en coche fueron agotadores. Compara una formación allí con un curso escolar más. La escuela ofrece un curso de tecnología.
 {{< /tl >}}
 
 Zeichne einen Zeitstrahl. Trage nur Ereignisse ein, die du belegen kannst. Falls eine Reihenfolge unklar bleibt, verbinde die Ereignisse mit einer gestrichelten Linie.
@@ -107,7 +107,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-A Toni le ha gustado las prácticas en la empresa. Le gusta el trabajo con madera, pero los largos trayectos en coche fueron agotadores. Compara una formación allí con un curso escolar más. La escuela ofrece un curso de 〔 … 〕.
+A Toni le han gustado las prácticas en la empresa. Le gusta el trabajo con madera, pero los largos trayectos en coche fueron agotadores. Compara una formación allí con un curso escolar más. La escuela ofrece un curso de 〔 … 〕.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

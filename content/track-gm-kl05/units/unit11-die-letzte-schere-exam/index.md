@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Hacemos una casa. Tengo papel y pegamento. Me falta un tijera. El papel solo alcanza para dos ventanas.
+Hacemos una casa. Tengo papel y pegamento. Me faltan unas tijeras. El papel solo alcanza para dos ventanas.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

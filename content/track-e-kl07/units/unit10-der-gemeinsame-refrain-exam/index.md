@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Para nuestra canción, cuatro grupos escriben un estrofa cada uno. Los textos son diferentes, pero el estribillo debe funcionar para todos. Una palabra aparece en cada estrofa: camino. El estribillo tiene dos líneas. Cada línea empieza con un verbo.
+Para nuestra canción, cuatro grupos escriben una estrofa cada uno. Los textos son diferentes, pero el estribillo debe funcionar para todos. Una palabra aparece en cada estrofa: camino. El estribillo tiene dos líneas. Cada línea empieza con un verbo.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

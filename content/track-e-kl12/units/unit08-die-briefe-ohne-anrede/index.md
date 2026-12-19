@@ -69,7 +69,7 @@ Sieh dir die Zeichnung „Die Autorin mit der Schreibfeder“ auf dem Lernblatt 
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Un fajo de cartas nunca enviadas comienza cada una con una línea en blanco. La autora no pone fecha y solo utiliza el pronombre «nosotros». En la posterior edición en libro, sobre cada carta figura un nombre de lugar. Según el posfacio, los nombres de lugar proceden de otra mano. Deben facilitar la lectura. El orden de las hojas sigue los nombres de lugar. La edición ordena alfabéticamente.
+Un fajo de cartas nunca enviadas comienza cada una con una línea en blanco. La autora no pone fecha y solo utiliza el pronombre «nosotros». En la posterior edición en libro, sobre cada carta figura un nombre de lugar. Según el epílogo, los nombres de lugar proceden de otra mano. Deben facilitar la lectura. El orden de las hojas sigue los nombres de lugar. La edición ordena alfabéticamente.
 {{< /tl >}}
 
 Trenne Beschreibung und Bewertung. Markiere ein Wort, dessen Austausch die Wirkung verändern könnte. Lass einen Partner deine Entscheidung prüfen.
@@ -107,7 +107,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Un fajo de cartas nunca enviadas comienza cada una con una línea en blanco. La autora no pone fecha y solo utiliza el pronombre «nosotros». En la posterior edición en libro, sobre cada carta figura un nombre de lugar. Según el posfacio, los nombres de lugar proceden de otra mano. Deben facilitar la lectura. El orden de las hojas sigue los nombres de lugar. La edición ordena 〔 … 〕.
+Un fajo de cartas nunca enviadas comienza cada una con una línea en blanco. La autora no pone fecha y solo utiliza el pronombre «nosotros». En la posterior edición en libro, sobre cada carta figura un nombre de lugar. Según el epílogo, los nombres de lugar proceden de otra mano. Deben facilitar la lectura. El orden de las hojas sigue los nombres de lugar. La edición ordena 〔 … 〕.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

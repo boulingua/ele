@@ -73,7 +73,7 @@ Vergleiche jede Antwort mit der zugehörigen Aufgabenstellung. Prüfe besonders 
 
 {{< details title="Lösungen und Belege" role="key" >}}
 
-1. 1. Brot. 2. Eine Brötchen. Je ein Punkt für die erste zutreffende Antwort, die zweite zutreffende Antwort und ein passend erklärtes Zitat.
+1. 1. Brot. 2. Ein Brötchen. Je ein Punkt für die erste zutreffende Antwort, die zweite zutreffende Antwort und ein passend erklärtes Zitat.
 2. Je ein Punkt für eine präzise beantwortbare Frage, die zutreffende Antwort und eine thematisch passende offene Frage. Als Bezug für die erste Frage eignet sich etwa der folgende Ausschnitt.
 
 {{< tl block >}}

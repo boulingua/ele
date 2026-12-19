@@ -69,7 +69,7 @@ Sieh dir die Zeichnung „Zwei Standpunkte“ auf dem Lernblatt an. Falls du ohn
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-El panadero quiere apagar la fuente por la noche porque tiene que dormir temprano. Una musicista trabaja por la tarde y disfruta del suave burbujeo en el camino de vuelta a casa. Ambos citan la tranquilidad del barrio como motivo de su postura. La panadería está justo en la plaza.
+El panadero quiere apagar la fuente por la noche porque tiene que dormir temprano. Una música trabaja por la tarde y disfruta del suave burbujeo en el camino de vuelta a casa. Ambos citan la tranquilidad del barrio como motivo de su postura. La panadería está justo en la plaza.
 {{< /tl >}}
 
 Trenne Beschreibung und Bewertung. Markiere ein Wort, dessen Austausch die Wirkung verändern könnte. Lass einen Partner deine Entscheidung prüfen.
@@ -107,7 +107,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-El panadero quiere apagar la fuente por la noche porque tiene que dormir temprano. Una musicista trabaja por la tarde y disfruta del suave burbujeo en el camino de vuelta a casa. Ambos citan la tranquilidad del barrio como motivo de su postura. La panadería está justo en la 〔 … 〕.
+El panadero quiere apagar la fuente por la noche porque tiene que dormir temprano. Una música trabaja por la tarde y disfruta del suave burbujeo en el camino de vuelta a casa. Ambos citan la tranquilidad del barrio como motivo de su postura. La panadería está justo en la 〔 … 〕.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

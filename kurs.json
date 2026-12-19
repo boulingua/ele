@@ -445,7 +445,7 @@
       ],
       "target": [
         "Hacemos una casa. Tengo papel y pegamento.",
-        "Me falta un tijera.",
+        "Me faltan unas tijeras.",
         "El papel solo alcanza para dos ventanas."
       ],
       "topic": "arbeit",
@@ -1529,7 +1529,7 @@
         "Mikrofon"
       ],
       "target": [
-        "Para nuestro podcast, entrevistamos al conserje. Su voz es baja porque el micrófono está lejos. Al fondo suena el timbre.",
+        "Para nuestro pódcast, entrevistamos al conserje. Su voz es baja porque el micrófono está lejos. Al fondo suena el timbre.",
         "Repetimos la última pregunta.",
         "Para la próxima grabación, la sala de música está libre."
       ],
@@ -2159,7 +2159,7 @@
         "Schuljahr"
       ],
       "target": [
-        "A Toni le ha gustado las prácticas en la empresa. Le gusta el trabajo con madera, pero los largos trayectos en coche fueron agotadores. Compara una formación allí con un curso escolar más.",
+        "A Toni le han gustado las prácticas en la empresa. Le gusta el trabajo con madera, pero los largos trayectos en coche fueron agotadores. Compara una formación allí con un curso escolar más.",
         "La escuela ofrece un curso de tecnología.",
         "En otoño hay un día de orientación."
       ],
@@ -3664,9 +3664,9 @@
         "Meinung"
       ],
       "target": [
-        "Hacemos una selfie después del ensayo. Dos niños quieren compartir la foto en el chat de la clase. Nika quiere pedir la opinión de todas las personas de la foto antes.",
+        "Hacemos un selfi después del ensayo. Dos niños quieren compartir la foto en el chat de la clase. Nika quiere pedir la opinión de todas las personas de la foto antes.",
         "Una persona ya se ha ido.",
-        "Nika propone una foto de los atrejos."
+        "Nika propone una foto de los accesorios."
       ],
       "topic": "kommunikation",
       "slug": "ein-foto-nur-fuer-uns",
@@ -3769,7 +3769,7 @@
         "Weg"
       ],
       "target": [
-        "Para nuestra canción, cuatro grupos escriben un estrofa cada uno. Los textos son diferentes, pero el estribillo debe funcionar para todos. Una palabra aparece en cada estrofa: camino.",
+        "Para nuestra canción, cuatro grupos escriben una estrofa cada uno. Los textos son diferentes, pero el estribillo debe funcionar para todos. Una palabra aparece en cada estrofa: camino.",
         "El estribillo tiene dos líneas.",
         "Cada línea empieza con un verbo."
       ],
@@ -4434,7 +4434,7 @@
         "Grund"
       ],
       "target": [
-        "El panadero quiere apagar la fuente por la noche porque tiene que dormir temprano. Una musicista trabaja por la tarde y disfruta del suave burbujeo en el camino de vuelta a casa. Ambos citan la tranquilidad del barrio como motivo de su postura.",
+        "El panadero quiere apagar la fuente por la noche porque tiene que dormir temprano. Una música trabaja por la tarde y disfruta del suave burbujeo en el camino de vuelta a casa. Ambos citan la tranquilidad del barrio como motivo de su postura.",
         "La panadería está justo en la plaza.",
         "La fuente tiene dos escalones para el flujo del agua."
       ],
@@ -5799,7 +5799,7 @@
         "Ortsnamen"
       ],
       "target": [
-        "Un fajo de cartas nunca enviadas comienza cada una con una línea en blanco. La autora no pone fecha y solo utiliza el pronombre «nosotros». En la posterior edición en libro, sobre cada carta figura un nombre de lugar. Según el posfacio, los nombres de lugar proceden de otra mano. Deben facilitar la lectura. El orden de las hojas sigue los nombres de lugar.",
+        "Un fajo de cartas nunca enviadas comienza cada una con una línea en blanco. La autora no pone fecha y solo utiliza el pronombre «nosotros». En la posterior edición en libro, sobre cada carta figura un nombre de lugar. Según el epílogo, los nombres de lugar proceden de otra mano. Deben facilitar la lectura. El orden de las hojas sigue los nombres de lugar.",
         "La edición ordena alfabéticamente.",
         "Una carta hasta ahora suelta lleva un tratamiento en singular."
       ],
@@ -6491,7 +6491,7 @@
       "answer": "Flo. Ein Käsesandwich.",
       "task": "Bestelle Mittagessen für zwei Personen. Nimm ein Stück Obst und bitte höflich um ein Getränk.",
       "examq": "Was gibt es zur Suppe? Welches Essen gibt es mit kostenlosem Tee?",
-      "examkey": "1. Brot. 2. Eine Brötchen.",
+      "examkey": "1. Brot. 2. Ein Brötchen.",
       "examtask": "Bestelle zwei Artikel vom Wagen. Bitte höflich um ein Getränk, das der Wagen anbieten kann.",
       "topic": "alltag",
       "slug": "zwei-teller-fuer-das-mittagessen",
@@ -6595,7 +6595,7 @@
       "answer": "Aufschlagen. Zwei Bälle.",
       "task": "Lade eine Person zum gemeinsamen Sport ein. Beschreibe deine Stärke und bitte bei einer Technik um Hilfe.",
       "examq": "Welcher Tanz ist schnell? Was soll die andere Person mitbringen?",
-      "examkey": "1. Der zweite. 2. Flache Schuhe.",
+      "examkey": "1. Der zweite Tanz. 2. Flache Schuhe.",
       "examtask": "Antworte der Tänzerin. Biete Hilfe bei einem Schritt an und frag nach einem Treffen.",
       "topic": "alltag",
       "slug": "der-ersatzschlaeger",
@@ -6621,7 +6621,7 @@
       "answer": "Zu Hause. Die Schuhe des Sprechers.",
       "task": "Sende ein Wetterupdate. Sag, was draußen passiert, was du trägst und was ein Freund braucht.",
       "examq": "Wo wartet das Team? Was machen die Kinder?",
-      "examkey": "1. Am See. 2. Sie fliegen eine Drache.",
+      "examkey": "1. Am See. 2. Sie lassen einen Drachen steigen.",
       "examtask": "Beschreibe deinen eigenen Tag am See. Nimm das Wetter, deine Kleidung und eine Aktivität auf.",
       "topic": "alltag",
       "slug": "regen-am-markttag",
@@ -6640,7 +6640,7 @@
       ],
       "target": [
         "El viernes es el cumpleaños de Paz. Tenemos una pequeña fiesta en casa a las cinco. Vienen diez personas. Hay un pastel de limón. ¿Os gusta el limón? También tenemos plátanos. Por favor, traed una taza.",
-        "Hacemos un picnic en el parque el domingo a las dos. Somos seis. ¿Os gustan las fresas? Por favor, traed una cuchara para el helado."
+        "Hacemos un pícnic en el parque el domingo a las dos. Somos seis. ¿Os gustan las fresas? Por favor, traed una cuchara para el helado."
       ],
       "title": "Ein Kuchen für zehn",
       "question": "Um wie viel Uhr beginnt die Party? Was müssen die Gäste mitbringen?",
@@ -7064,7 +7064,7 @@
       "task": "Schreibe eine Entschuldigung für unklare Anweisungen. Ordne die Ereignisse, übernimm die Verantwortung und biete einen Weg an, das Problem beim nächsten Mal zu vermeiden.",
       "examq": "Was erwarteten die Besucher? Was hatten sie vor der Erklärung getan?",
       "examkey": "1. Sie erwarteten Getränke. 2. Sie hatten ihre Tassen mit Tee gefüllt.",
-      "examtask": "Entschuldige dich als Organisator, erkläre die Abfolge und schreibe einen klareren Satz für das nächste Aushang.",
+      "examtask": "Entschuldige dich als Organisator, erkläre die Abfolge und schreibe einen klareren Satz für den nächsten Aushang.",
       "topic": "gesellschaft",
       "slug": "die-irrefuehrende-einladung",
       "caption": "Ein Missverständnis klären",
@@ -7445,12 +7445,12 @@
         "A studio plans to record all rehearsals so members can review mistakes. Some musicians say they would be less willing to experiment. A tutor suggests recording only a final run when the whole group agrees."
       ],
       "target": [
-        "Una asociación de vivienda propone instalar una cámara en la entrada de un jardín compartido tras tres informes de bancos dañados. El borrador del aviso promete un espacio más seguro y dice que las grabaciones se guardarían durante un mes. No dice quién las vería ni cómo la asociación mediría el éxito. Los residentes que usan el jardín para reuniones vespertinas temen que grabar cada llegada podría desanimar la asistencia. Otro residente sugiere mejorar primero la iluminación y revisar los informes de daños después de seis semanas.",
-        "Un estudio planea grabar todas las ensayanzas para que los miembros puedan revisar sus errores. Algunos músicos dicen que estarían menos dispuestos a experimentar. Un tutor sugiere grabar solo una última repetición cuando todo el grupo esté de acuerdo."
+        "Una asociación de vivienda propone instalar una cámara en la entrada de un jardín compartido tras tres informes de bancos dañados. El borrador del aviso promete un espacio más seguro y dice que las grabaciones se guardarían durante un mes. No dice quién las vería ni cómo la asociación mediría el éxito. Los residentes que usan el jardín para reuniones vespertinas temen que grabar cada llegada desanime a los asistentes. Otro residente sugiere mejorar primero la iluminación y revisar los informes de daños después de seis semanas.",
+        "Un estudio planea grabar todos los ensayos para que los miembros puedan revisar sus errores. Algunos músicos dicen que estarían menos dispuestos a experimentar. Un tutor sugiere grabar solo una última repetición cuando todo el grupo esté de acuerdo."
       ],
       "title": "Eine Kamera am Tor",
-      "question": "Welche operative Frage bleibt unbeantwortet? Welche Alternative mit geringerer Auswirkung wird vorgeschlagen?",
-      "answer": "Wer hätte Zugriff auf die Aufnahmen. Verbessere die Beleuchtung und werte die Berichte nach sechs Wochen aus.",
+      "question": "Welche Frage zum Einsatz der Kamera bleibt offen? Welche weniger einschneidende Alternative wird vorgeschlagen?",
+      "answer": "Es ist unklar, wer die Aufnahmen sehen darf. Als Alternative könnte man die Beleuchtung verbessern und nach sechs Wochen die Schadensmeldungen prüfen.",
       "task": "Schreibe eine Antwort für den Verein. Wäge beide Bedenken ab, schlage eine Testphase vor und benenne, welche Beweise deine Empfehlung ändern würden.",
       "examq": "Welcher Nutzen ist beabsichtigt? Welche Wirkung fürchten einige Musiker?",
       "examkey": "1. Mitglieder können Fehler überprüfen. 2. Geringere Bereitschaft zum Experimentieren.",
@@ -7475,9 +7475,9 @@
         "Una descripción de proyecto cuenta una historia vívida sobre una bicicleta reparada y luego promete acabar con el desperdicio en la ciudad. El taller tiene espacio para seis reparaciones cada sábado. El patrocinador pide una meta mensual realista."
       ],
       "title": "Feedback, das einen Entwurf verändert",
-      "question": "Welcher Teil der Bewerbung übersteigt die Belege? Welche Details verlangt der Förderer?",
-      "answer": "Das schulbezogene Versprechen ist unverhältnismäßig zu zwölf Tischen in einem Saal. Erstjährige Begünstigte und Häufigkeit des Zugangs.",
-      "task": "Schreibe konstruktives Randfeedback. Erhalte eine Stärke, erkläre ein Problem und gib eine mögliche Überarbeitung mit klar gekennzeichneten Annahmen an.",
+      "question": "Was verspricht der Antrag, ohne es zu belegen? Welche Angaben fordert der Geldgeber?",
+      "answer": "Zwölf Tische in einem einzigen Saal reichen kaum für den ganzen Bezirk. Gefragt ist, wer im ersten Jahr von dem Angebot profitiert und wie oft es genutzt werden kann.",
+      "task": "Schreibe hilfreiche Randnotizen. Würdige eine Stärke, erkläre ein Problem und schlage eine Änderung vor. Kennzeichne dabei deine Annahmen.",
       "examq": "Welche Aussage ist zu breit? Was begrenzt das monatliche Ziel?",
       "examkey": "1. Abfallbeseitigung in der ganzen Stadt. 2. Die Kapazität beträgt sechs Reparaturen an jedem Samstag.",
       "examtask": "Gib der Autorin oder dem Autor spezifisches Feedback. Behalte ein nützliches Detail bei, schlage einen messbaren Satz vor und kennzeichne alle Annahmen über den Monat.",
@@ -7555,7 +7555,7 @@
       "title": "Zwei Rezensionen über einen Raum",
       "question": "Welche gemeinsamen Beobachtungen stützen die gegensätzlichen Urteile? Welches Bedürfnis könnte der Guide erfüllen?",
       "answer": "Beide sahen den Stuhl und bemerkten das Fehlen von Wandbeschriftungen. Besucher, die Hintergrundinformationen suchen, könnten die Geschichte des Stuhls erfahren.",
-      "task": "Vergleiche die beiden Rezensionen für ein Museumsnewsletter. Identifiziere ihre unterschiedlichen Maßstäbe und bewerte den vorgeschlagenen Guide anhand beider.",
+      "task": "Vergleiche die beiden Rezensionen für einen Museumsnewsletter. Identifiziere ihre unterschiedlichen Maßstäbe und bewerte den vorgeschlagenen Guide anhand beider.",
       "examq": "In welchem Punkt sind sich die Gäste einig? Warum wird das Tempo unterschiedlich beurteilt?",
       "examkey": "1. Beide genossen das Essen. 2. Einer schätzt das Gespräch, während der andere nur eine begrenzte Pause hat.",
       "examtask": "Schreibe eine ausgewogene Rezension, die die Kriterien vergleicht, und urteile, wie gut das vorgeschlagene Menü beide Gruppen bedienen könnte.",
@@ -7679,7 +7679,7 @@
         "Whenever Sol missed the sea, he unfolded a paper boat and drew another street on it. By winter the sheet was a map of the inland town. On the first warm day he folded it again and left it beside the river. He waited for the rain."
       ],
       "target": [
-        "Cuando Mara cruzó la plaza por primera vez, las ventanas de enfrente eran pequeños sobres amarillos, cada uno conteniendo una carta destinada a otra persona. Años después, desde la habitación que había alquilado sobre la farmacia, observó cómo las oficinas se vaciaban al atardecer. Uno a uno, los sobres se sellaron a sí mismos. Dejó su lámpara encendida cuando bajó a comprar leche. Desde el acera miró hacia arriba, contenta de encontrar una carta esperándola. La habitación estaba exactamente como la había dejado. Se quedó fuera hasta que la leche se calentó.",
+        "Cuando Mara cruzó la plaza por primera vez, las ventanas de enfrente eran pequeños sobres amarillos, cada uno conteniendo una carta destinada a otra persona. Años después, desde la habitación que había alquilado sobre la farmacia, observó cómo las oficinas se vaciaban al atardecer. Uno a uno, los sobres se sellaron a sí mismos. Dejó su lámpara encendida cuando bajó a comprar leche. Desde la acera miró hacia arriba, contenta de encontrar una carta esperándola. La habitación estaba exactamente como la había dejado. Se quedó fuera hasta que la leche se calentó.",
         "Cada vez que Sol echaba de menos el mar, desplegaba un barco de papel y dibujaba otra calle en él. Para el invierno, la hoja era un mapa de la ciudad del interior. El primer día cálido, lo dobló de nuevo y lo dejó junto al río. Esperó a la lluvia."
       ],
       "title": "Eine Stadt, gemessen in Fenstern",
@@ -7688,7 +7688,7 @@
       "task": "Schreibe eine detaillierte Analyse, die das Bild des Umschlags durch drei Momente verfolgt. Biete eine alternative Interpretation der letzten Verzögerung an und entscheide, welche am besten passt.",
       "examq": "Welche physische Verwandlung verbindet die Stadt und das Meer? Welches Detail erschwert ein sofortiges Abschiednehmen?",
       "examkey": "1. Das Papier wechselt zwischen einem Boot und einer Straßenkarte. 2. Sol wartet auf Regen, nachdem er das Boot am Fluss verlassen hat.",
-      "examtask": "Entwickle zwei Lesarten des Papierboots. Verfolge die wiederholte Geste des Falten und erkläre, wie das Ende deine Beurteilung beeinflusst.",
+      "examtask": "Entwickle zwei Lesarten des Papierboots. Verfolge das wiederholte Falten und erkläre, wie das Ende deine Beurteilung beeinflusst.",
       "topic": "kultur",
       "slug": "eine-stadt-gemessen-in-fenstern",
       "caption": "Roman mit Großstadtkulisse",
@@ -7914,7 +7914,7 @@
       ],
       "target": [
         "Un archivo municipal puede digitalizar una colección este año. El registro de su sala de lectura muestra solicitudes repetidas de mapas del puerto. Un colectivo de voluntarios ofrece transcribir un conjunto de entrevistas grabadas con antiguos estibadores, siempre que las grabaciones sigan siendo accesibles localmente. Varios hablantes pidieron aprobar extractos antes de la publicación. Los mapas son físicamente estables, mientras que el archivo solo tiene una máquina funcional capaz de reproducir las entrevistas. Un miembro del consejo argumenta que la demanda debería decidir el orden. El archivero responde que un elemento que no se puede reproducir fácilmente es poco probable que aparezca en un registro de solicitudes exitosas.",
-        "Un teatro puede restaurar una colección. Los bocetos de vestuario son consultados con frecuencia y permanecen estables. Las ensayos grabados requieren un reproductor que está fallando. Varios intérpretes pidieron revisar extractos antes del uso público. El registro de visitantes solo registra consultas completadas."
+        "Un teatro puede restaurar una colección. Los bocetos de vestuario son consultados con frecuencia y permanecen estables. Los ensayos grabados requieren un reproductor que está fallando. Varios intérpretes pidieron revisar extractos antes del uso público. El registro de visitantes solo registra consultas completadas."
       ],
       "title": "Das Archiv von morgen",
       "question": "Welchen möglichen Auswahleffekt identifiziert die Archivarin? Welche Entscheidungen müssen für die Interviews getrennt werden?",
